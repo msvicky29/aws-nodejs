@@ -18,4 +18,6 @@ route.delete('/delete-img',deleteImage)
 route.get('/get-from-api',getProductsFromAPI)
 route.post('/login-otp',rateLimitRedis,loginOtp)
 route.post('/verify-otp',verifyOtp)
+
+// NOW edit will seen in feature-login branch
 module.exports=route;
